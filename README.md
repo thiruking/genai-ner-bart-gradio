@@ -111,23 +111,8 @@ demo.launch()
 
 ### OUTPUT:
 
-**API Token-Level Output:**
-```text
-Input: "My name is Thirumalai, I am an AI Engineer and I live in Chennai."
+<img width="1177" height="625" alt="image" src="https://github.com/user-attachments/assets/f4370b29-498b-40ef-b2b1-dedfa97167ea" />
 
-[{'entity': 'B-PER', 'score': 0.99845755, 'index': 4, 'word': 'T', 'start': 11, 'end': 12},
- {'entity': 'B-PER', 'score': 0.9332211, 'index': 5, 'word': '##hir', 'start': 12, 'end': 15},
- {'entity': 'I-PER', 'score': 0.3765244, 'index': 6, 'word': '##uma', 'start': 15, 'end': 18},
- {'entity': 'I-PER', 'score': 0.70108235, 'index': 7, 'word': '##lai', 'start': 18, 'end': 21},
- {'entity': 'B-MISC', 'score': 0.64872164, 'index': 12, 'word': 'AI', 'start': 31, 'end': 33},
- {'entity': 'I-MISC', 'score': 0.63361394, 'index': 13, 'word': 'Engineer', 'start': 34, 'end': 42},
- {'entity': 'B-LOC', 'score': 0.998823, 'index': 18, 'word': 'Chennai', 'start': 57, 'end': 64}]
-```
-
-**Gradio HighlightedText Output:**
-- `T` (`PER`), `hirumalai` (`PER`)
-- `AI Engineer` (`MISC`)
-- `Chennai` (`LOC`)
 
 ### RESULT:
 Thus, the Named Entity Recognition (NER) prototype was successfully implemented using the Hugging Face NER inference endpoint and deployed with an interactive Gradio web interface (`EX05.ipynb`). The application accurately extracts, merges, and highlights entities (`PER`, `ORG`, `LOC`, `MISC`) from user-entered text.
